@@ -6,5 +6,5 @@ Allow: /
 
 User-agent: GPTBot
 Allow: /
-
+.
 Sitemap: https://lucasmartinspersonal.netlify.app/sitemap.xml
