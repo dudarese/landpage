@@ -16,7 +16,9 @@
   <meta property="og:title" content="Personal Trainer em São Leopoldo | Lucas Martins" />
   <meta property="og:description"
     content="Treinos individuais, em dupla e consultoria online em São Leopoldo e na Região Metropolitana de Porto Alegre." />
-  <meta name="twitter:card" content="summary" />
+  <meta property="og:image" content="https://lucasmartinspersonal.netlify.app/novafoto_lucas.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://lucasmartinspersonal.netlify.app/novafoto_lucas.jpg" />
   <title>Personal Trainer em São Leopoldo | Lucas Martins</title>
   <link rel="icon" type="image/svg+xml" href="favicon.svg" />
   <script type="application/ld+json">
@@ -697,6 +699,58 @@
       color: var(--ink);
     }
 
+    .local-copy {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 24px;
+      margin-bottom: 36px;
+    }
+
+    .local-copy p,
+    .local-step p,
+    .faq-item p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .local-steps {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      border-top: 1px solid var(--line);
+    }
+
+    .local-step {
+      padding: 22px 24px 0 0;
+    }
+
+    .local-step + .local-step {
+      padding-left: 24px;
+      border-left: 1px solid var(--line);
+    }
+
+    .local-step h3,
+    .faq-item h3 {
+      margin: 0 0 10px;
+      font-family: var(--display);
+      font-size: 25px;
+      line-height: 1.05;
+      text-transform: uppercase;
+    }
+
+    .faq-list {
+      border-top: 1px solid var(--line);
+    }
+
+    .faq-item {
+      padding: 22px 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .faq-item h3 {
+      font-size: 23px;
+    }
+
     .form-note {
       margin: 0;
       color: #52602f;
@@ -849,6 +903,11 @@
         font-size: 35px;
       }
 
+      .local-copy {
+        grid-template-columns: 1fr;
+        gap: 15px;
+      }
+
       .contact-inner {
         grid-template-columns: 1fr 330px;
         gap: 30px;
@@ -942,6 +1001,11 @@
         min-height: 56px;
       }
 
+      .contact-form .button:hover {
+        background: #22262a;
+        color: #fff;
+      }
+
       .ticker-item {
         font-size: 9px;
       }
@@ -1012,6 +1076,21 @@
 
       .story-copy h2 {
         font-size: 39px;
+      }
+
+      .local-steps {
+        grid-template-columns: 1fr;
+      }
+
+      .local-step,
+      .local-step + .local-step {
+        padding: 19px 0;
+        border-bottom: 1px solid var(--line);
+        border-left: 0;
+      }
+
+      .local-step:first-child {
+        padding-top: 20px;
       }
 
       .contact {
@@ -1475,10 +1554,6 @@
         min-height: 56px;
       }
 
-      .contact-form .button:hover {
-        background: #22262a;
-        color: #fff;
-      }
     }
   </style>
 </head>
@@ -1486,7 +1561,7 @@
 <body>
   <header class="header">
     <nav class="nav wrap" aria-label="Navegação principal">
-      <a class="brand" href="#lucas" aria-label="Lucas Martins, início">
+      <a class="brand" href="#inicio" aria-label="Lucas Martins, início">
         <span class="brand-mark" aria-hidden="true">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"
             stroke-linejoin="round">
@@ -1510,23 +1585,6 @@
   </header>
 
   <main>
-    <section class="section wrap story" id="lucas">
-      <div class="story-visual">
-        <img src="novafoto_lucas.jpg" alt="Lucas Martins, personal trainer" loading="lazy" />
-        <span class="story-label">Constância > pressa</span>
-      </div>
-      <div class="story-copy">
-        <p class="eyebrow">Seu personal</p>
-        <h2 class="display">Treino com ciência. Atenção de verdade.</h2>
-        <p>Sou Lucas Martins, personal trainer formado em Educação Física e pós-graduando em Neurociência Aplicada à
-          Saúde e Bem-Estar. Uno conhecimento técnico e acompanhamento individual para construir treinos que façam
-          sentido para seus objetivos e sua rotina.</p>
-        <div class="story-person"><span class="person-mark">LM</span>
-          <div><strong>Lucas Martins</strong><span>Personal trainer</span></div>
-        </div>
-      </div>
-    </section>
-
     <section class="hero wrap" id="inicio">
       <div class="hero-copy">
         <p class="eyebrow">Personal trainer · São Leopoldo, RS</p>
@@ -1572,6 +1630,23 @@
           </svg> Mais força pra vida real</span>
       </div>
     </div>
+
+    <section class="section wrap story" id="lucas">
+      <div class="story-visual">
+        <img src="novafoto_lucas.jpg" alt="Lucas Martins, personal trainer em São Leopoldo" loading="lazy" />
+        <span class="story-label">Constância > pressa</span>
+      </div>
+      <div class="story-copy">
+        <p class="eyebrow">Seu personal</p>
+        <h2 class="display">Treino com ciência. Atenção de verdade.</h2>
+        <p>Sou Lucas Martins, personal trainer formado em Educação Física e pós-graduando em Neurociência Aplicada à
+          Saúde e Bem-Estar. Uno conhecimento técnico e acompanhamento individual para construir treinos que façam
+          sentido para seus objetivos e sua rotina.</p>
+        <div class="story-person"><span class="person-mark">LM</span>
+          <div><strong>Lucas Martins</strong><span>Personal trainer</span></div>
+        </div>
+      </div>
+    </section>
 
     <section class="section wrap" id="metodo">
       <div class="section-heading">
@@ -1633,6 +1708,67 @@
       </div>
     </section>
 
+    <section class="section wrap local-seo" aria-labelledby="local-title">
+      <p class="eyebrow">Treino personalizado na região</p>
+      <h2 class="display" id="local-title">Personal trainer em São Leopoldo</h2>
+      <div class="local-copy">
+        <p>Se você procura um personal trainer em São Leopoldo, o acompanhamento começa por entender o que faz sentido
+          para você. Em uma conversa inicial, Lucas conhece seus objetivos, sua experiência com exercícios e a rotina
+          que precisa acomodar os treinos. Essas informações ajudam a orientar um plano individual, em vez de uma
+          sequência genérica de exercícios.</p>
+        <p>O atendimento inclui treinos presenciais em São Leopoldo e na Região Metropolitana de Porto Alegre, além de
+          consultoria online. A disponibilidade, o formato e o local dos encontros presenciais são combinados
+          diretamente, de acordo com a sua região e agenda. Na consultoria online, você recebe orientação para treinar
+          com mais autonomia, mantendo o acompanhamento alinhado às suas metas.</p>
+      </div>
+      <div class="local-steps">
+        <article class="local-step">
+          <h3>Conversa inicial</h3>
+          <p>Alinhe seus objetivos, sua rotina e o formato de acompanhamento antes de começar.</p>
+        </article>
+        <article class="local-step">
+          <h3>Plano individual</h3>
+          <p>O treino considera seu momento e pode ser individual, em dupla ou online.</p>
+        </article>
+        <article class="local-step">
+          <h3>Acompanhamento</h3>
+          <p>As orientações e os ajustes acompanham sua evolução e a consistência possível para você.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section wrap faq" aria-labelledby="faq-title">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Dúvidas frequentes</p>
+          <h2 class="display" id="faq-title">Antes de começar</h2>
+        </div>
+        <p>Informações para escolher o formato de treino e dar o próximo passo com tranquilidade.</p>
+      </div>
+      <div class="faq-list">
+        <article class="faq-item">
+          <h3>Como funciona a primeira conversa?</h3>
+          <p>É um momento para falar sobre seus objetivos, sua experiência com atividade física e sua disponibilidade.
+            Assim, vocês podem entender qual formato de acompanhamento combina melhor com sua rotina.</p>
+        </article>
+        <article class="faq-item">
+          <h3>Preciso já ter experiência com musculação?</h3>
+          <p>Não é necessário chegar com um plano pronto. Conte ao Lucas como está sua rotina hoje para que a orientação
+            considere seu ponto de partida e seus objetivos.</p>
+        </article>
+        <article class="faq-item">
+          <h3>Onde acontecem os treinos presenciais?</h3>
+          <p>O atendimento é voltado a São Leopoldo e à Região Metropolitana de Porto Alegre. Consulte pelo WhatsApp
+            sobre locais disponíveis na sua região e os horários.</p>
+        </article>
+        <article class="faq-item">
+          <h3>Posso fazer consultoria de treino online?</h3>
+          <p>Sim. A consultoria online é uma opção para quem busca orientação à distância. Converse com o Lucas para
+            explicar seus objetivos e saber como funciona o acompanhamento.</p>
+        </article>
+      </div>
+    </section>
+
     <section class="contact" id="contato">
       <div class="contact-inner wrap">
         <div class="contact-copy">
@@ -1661,7 +1797,7 @@
 
   <footer class="footer">
     <div class="footer-main wrap">
-      <a class="brand" href="#lucas" aria-label="Lucas Martins, voltar ao início"><span class="brand-mark"
+      <a class="brand" href="#inicio" aria-label="Lucas Martins, voltar ao início"><span class="brand-mark"
           aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"
             stroke-linecap="round" stroke-linejoin="round">
             <path d="M3 12h4l3-8 4 16 3-8h4" />
